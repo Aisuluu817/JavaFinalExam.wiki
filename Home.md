@@ -49,6 +49,7 @@ It is a multiple choice quiz consisting of 10 questions (number of questions can
 ## Detailed description
 
 The main method is in Quiz.class, so everything starts here. To create an application window in Swing we use JFrame class and create object window of this class (set title and size for window). The JPanel is a simplest container class. It provides space in which an application can attach any other component. Then object of WelcomePage.class is created. Here we have working fields and buttons: 
+
 “Play” – in order to start taking the quiz
 
 “Instructions” – gives instructions that we need to follow (what is expected)
