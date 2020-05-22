@@ -28,9 +28,11 @@ Get benefit from taking the quiz by memorizing the information from it, enhance 
 -Provided full report
 
 ## Project Description
+
 It is a multiple choice quiz consisting of 10 questions (number of questions can be changed according to the user) related to Java Programming language. There is a time limit to take this quiz. The user is given 1 minute to complete it. Also there are two hints that user can pick: 1) that looks like a lamp, which gives you a clue to the right answer and 2) 50:50 that eliminates the wrong answers and gives you a chance 50% to pick a correct answer. After you choose one option (among four) it moves to the next question. As user completes the quiz the record of the correct answers appears on the pane. User has an option to save the score with name (user can enter the name) or to exit the quiz-game.
 
 ## Feature list:
+
 -Classes with creating objects
 
 -Swing and JavaFx GUI Frameworks
@@ -45,6 +47,7 @@ It is a multiple choice quiz consisting of 10 questions (number of questions can
 
 
 ##Detailed description
+
 The main method is in Quiz.class, so everything starts here. To create an application window in Swing we use JFrame class and create object window of this class (set title and size for window). The JPanel is a simplest container class. It provides space in which an application can attach any other component. Then object of WelcomePage.class is created. Here we have working fields and buttons: “Play” – in order to start taking the quiz
 “Instructions” – gives instructions that we need to follow (what is expected)
 “Exit” – to exit the quiz and close window.
@@ -55,6 +58,7 @@ If user chooses “Play” the quiz starts and questions are given one by one wi
 ![](https://github.com/Aisuluu817/JavaFinalExam/blob/master/QuizzzFinal/Img/QuestionEx.png)
 
 ##Working with files
+
 As user finishes attempting quiz or runs out of time the program ask to enter the name. Then user can choose to save score or to exit. If user chooses “Save score” the program shows saved records of previous attempts and gives a comment about user’s current score. First, it reads from the file and checks if the current score is higher than previous one. If it is, then the current score becomes the highest score. This way working with files as database systems is also included.
 
 ![](https://github.com/Aisuluu817/JavaFinalExam/blob/master/QuizzzFinal/Img/EnterName.png)
