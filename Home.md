@@ -1,5 +1,5 @@
 Welcome to the JavaFinalExam wiki!
-Here you can view the full project Report.
+Here you can view the full Project Report.
 
 ## Title of the Project – Quizzz
  The original code was taken from https://github.com/wadiemendja/Multiple-Choice-Quiz, and modified by me, so it meets the requirements of Final Project submission and satisfies my preferences.
